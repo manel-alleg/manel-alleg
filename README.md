@@ -1,69 +1,50 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&text=HELLO&fontAlign=50&fontAlignY=55&fontColor=000000&color=ffffff" />
-</p>
-
-<h2 align="center">A minimal repository for structured work</h2>
+<h1 align="center">Manel Alleg</h1>
 
 <p align="center">
-<b>hello</b> is a clean, documentation-first repository designed to signal<br/>
-<b>professionalism, clarity, and premium delivery quality</b>.
+  Marketing & Website Consultant • Strategy • Brand Systems • Conversion
 </p>
 
 <p align="center">
-  <a href="https://manelalleg.space"><b>Website</b></a> •
-  <a href="https://www.behance.net/manela7"><b>Behance</b></a> •
-  <a href="mailto:manelbusiness7@gmail.com"><b>Email</b></a>
+  <a href="https://manelalleg.space">Website</a> •
+  <a href="https://www.behance.net/manela7">Behance</a> •
+  <a href="mailto:manelbusiness7@gmail.com">Email</a>
 </p>
 
-<br/>
+---
+
+## 🧠 Overview
+I help businesses improve how they **position**, **communicate**, and **convert** by building structured acquisition systems:
+
+**Positioning → Website → Funnel → Conversion**
+
+My work is strategy-first, system-based, and built to scale.
 
 ---
 
-## ⚫ Why this repository exists
-
-This is not a random folder.
-
-This repository is part of a professional workflow built around:
-- **structured thinking**
-- **clean documentation**
-- **repeatable delivery**
-- **commercial protection through versioning**
-- **trust-building through clarity**
-
-When work is visible, organized, and consistent — confidence increases.
+## ✅ What I do
+- **Marketing strategy & positioning** (ICP, messaging, offer architecture)
+- **Website creation** (landing pages, redesigns, UX structure, SEO-ready flow)
+- **Brand systems** (guidelines, templates, design consistency rules)
 
 ---
 
-## ⚪ What you will find here
-
-This repository is designed to contain:
-- **assets** (visuals, previews, diagrams)
-- **documentation** (notes, methods, processes)
-- **templates** (systems, reusable frameworks)
-- **proof-of-work** (samples, examples, deliverables)
+## ⚡ Core strengths
+- Structured thinking (no random execution)
+- Conversion logic (UX + CTA performance)
+- Visual discipline + brand consistency
+- Reusable systems (templates, checklists, frameworks)
 
 ---
 
-## ◼️ Philosophy
-
-I don’t build random outputs.
-
-I build **systems**:
-- systems that scale
-- systems that protect
-- systems that convert
+## 🛠 Tools & workflow
+- Canva + Adobe Suite
+- Website builds (WordPress/Webflow workflows)
+- Documentation-first delivery
+- AI-supported execution for speed + scalability
 
 ---
 
-## Contact
-
-📩 **manelbusiness7@gmail.com**  
-🌐 **https://manelalleg.space**  
-🎨 **https://www.behance.net/manela7**
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=80&text=Minimal.%20Strategic.%20Effective.&fontAlign=50&fontAlignY=55&fontColor=000000&color=ffffff" />
-</p>
-
+## 📩 Contact
+**Email:** manelbusiness7@gmail.com  
+**Website:** https://manelalleg.space  
+**Portfolio:** https://www.behance.net/manela7
