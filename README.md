@@ -1,50 +1,50 @@
-<h1 align="center">Manel Alleg</h1>
-
 <p align="center">
-  Marketing & Website Consultant • Strategy • Brand Systems • Conversion
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=900&size=36&duration=2200&pause=600&center=true&vCenter=true&width=1400&lines=MANEL%20ALLEG;MARKETING%20%E2%80%A2%20BRAND%20SYSTEMS%20%E2%80%A2%20CONVERSION%20WEBSITES&color=AB543D&background=F6F4F400"
+    alt="MANEL ALLEG"
+  />
 </p>
 
 <p align="center">
-  <a href="https://manelalleg.space">Website</a> •
-  <a href="https://www.behance.net/manela7">Behance</a> •
-  <a href="mailto:manelbusiness7@gmail.com">Email</a>
+  <img src="https://img.shields.io/badge/Marketing%20Strategy-AB543D?style=for-the-badge&color=AB543D&labelColor=F6F4F4" />
+  <img src="https://img.shields.io/badge/Conversion%20Websites-AB543D?style=for-the-badge&color=AB543D&labelColor=F6F4F4" />
+  <img src="https://img.shields.io/badge/Brand%20Systems-AB543D?style=for-the-badge&color=AB543D&labelColor=F6F4F4" />
 </p>
 
----
+<p align="center">
+  <a href="https://manelalleg.space">
+    <img src="https://img.shields.io/badge/Website-manelalleg.space-AB543D?style=flat&logo=google-chrome&logoColor=AB543D&labelColor=F6F4F4"/>
+  </a>
+  <a href="https://www.behance.net/manela7">
+    <img src="https://img.shields.io/badge/Behance-Portfolio-AB543D?style=flat&logo=behance&logoColor=AB543D&labelColor=F6F4F4"/>
+  </a>
+  <a href="mailto:manelbusiness7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-manelbusiness7@gmail.com-AB543D?style=flat&logo=gmail&logoColor=AB543D&labelColor=F6F4F4"/>
+  </a>
+</p>
 
-## 🧠 Overview
-I help businesses improve how they **position**, **communicate**, and **convert** by building structured acquisition systems:
+<br/><br/>
+
+### Welcome ✨
+
+I’m **Manel** — I build premium marketing & design systems that make brands look **credible** and perform **better**.
+
+Not noise. Not random design.  
+Just clean, structured execution:
 
 **Positioning → Website → Funnel → Conversion**
 
-My work is strategy-first, system-based, and built to scale.
+<br/>
 
----
+### What I do
+- Marketing strategy (ICP, messaging, offer clarity)
+- Conversion websites (landing pages, UX structure, SEO-ready flow)
+- Brand systems (guidelines, templates, consistency rules)
 
-## ✅ What I do
-- **Marketing strategy & positioning** (ICP, messaging, offer architecture)
-- **Website creation** (landing pages, redesigns, UX structure, SEO-ready flow)
-- **Brand systems** (guidelines, templates, design consistency rules)
+<br/><br/>
 
----
-
-## ⚡ Core strengths
-- Structured thinking (no random execution)
-- Conversion logic (UX + CTA performance)
-- Visual discipline + brand consistency
-- Reusable systems (templates, checklists, frameworks)
-
----
-
-## 🛠 Tools & workflow
-- Canva + Adobe Suite
-- Website builds (WordPress/Webflow workflows)
-- Documentation-first delivery
-- AI-supported execution for speed + scalability
-
----
-
-## 📩 Contact
-**Email:** manelbusiness7@gmail.com  
-**Website:** https://manelalleg.space  
-**Portfolio:** https://www.behance.net/manela7
+<p align="center">
+  <sub>
+    Built with clarity • Designed with discipline • Made to convert
+  </sub>
+</p>
