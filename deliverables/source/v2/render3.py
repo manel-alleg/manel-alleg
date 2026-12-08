@@ -223,7 +223,6 @@ E += block(8.15, 11.25, [("script", "Chaque jeudi soir", 124)], cy=980)
 E += block(11.6, 14.25, [("script", "Le chef en scène", 124)], cy=980)
 E += block(14.5, 16.25, [("script", "Saveurs du terroir", 120)], cy=960)
 E += block(16.55, 21.7, [("script", "Un buffet", 136), ("script", "jamais le même", 120)], cy=980)
-E += block(22.15, 28.25, [("script", "Réservez", 136), ("script", "une émotion", 124)], cy=980)
 for (a_, b_, w_) in [(29.0, 30.45, "Goûtez."), (30.5, 31.95, "Partagez."), (32.0, 33.45, "Vivez.")]:
     E += block(a_, b_, [("script", w_, 150)], cy=960)
 E += [Txt("RÉSERVEZ VOTRE TABLE", "button", 34, 960, 33.5, 35.65)]
